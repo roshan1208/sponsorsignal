@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "runId": "KYS-20261208T004921Z",
+  "status": "verified",
+  "publishedAt": "2026-12-07 09:20 UTC",
+  "retrievedAt": "2026-12-08 00:49 UTC",
+  "effectiveAt": "",
+  "effectiveAtStatus": "not published separately by the source",
+  "source": {
+    "name": "Home Office Register of Licensed Sponsors (Workers)",
+    "url": "https://assets.publishing.service.gov.uk/media/6b1674cafa2e7c5afc3d19d3/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-07.csv",
+    "mediaType": "text/csv",
+    "sha256": "7db8ab2af7ba687274d3003d98d796cacb0db81f0e82565d1f66d3c9b4a09f15",
+    "bytes": 10907938,
+    "licence": "Open Government Licence v3.0",
+    "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  "pipeline": {
+    "parserVersion": "sponsor-register-parser/1",
+    "normalizerVersion": "sponsor-register-normalizer/1",
+    "outputSchemaVersion": "sponsor-register-output/1"
+  },
+  "input": {
+    "header": [
+      "Organisation Name",
+      "Town/City",
+      "County",
+      "Type & Rating",
+      "Route"
+    ],
+    "sourceRows": 142596,
+    "validRows": 142596,
+    "blankNameRows": 0,
+    "malformedRows": 0,
+    "exactDuplicateRows": 386
+  },
+  "output": {
+    "sponsorRecords": 127340,
+    "distinctSponsorNames": 127068,
+    "files": {
+      "data/sponsors.json": "83c0b74c957bbea24332ea7b34a143fe3b9a1c5cf149b6681b8bc41d3bc22173",
+      "data/changes.json": "c3f92964bd240c67f4e6c52f54b43b83e9596a399b6bcfd393621d9e40325755",
+      "data/meta.json": "57f553fa0343c2b3f4137a6996dad5de3b39773e5f37d8a3ff4eb4fbd6a8ad23"
+    }
+  },
+  "events": {
+    "recordFirstObserved": 153,
+    "recordNoLongerObserved": 139,
+    "ratingChanged": 3
+  },
+  "quality": {
+    "schemaValidated": true,
+    "rowCountValidated": true,
+    "guardOverridden": false
+  },
+  "previousManifestSha256": "db86f0a4e8a6e8fd4093957e1a2a2292bdfe115329b7f32551b0aa202f828e1d",
+  "manifestSha256": "dbb560f78792e3e119084e51f436dc70516025be0314a386ffe3fcd6a09c9c50"
+}

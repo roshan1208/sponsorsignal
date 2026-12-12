@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>KnowYourSponsor: Visa sponsors added and removed in Edinburgh</title>
+    <link>https://knowyoursponsor.co.uk/edinburgh/</link>
+    <atom:link href="https://knowyoursponsor.co.uk/feeds/edinburgh.xml" rel="self" type="application/rss+xml"/>
+    <description>Sponsor records in Edinburgh first or no longer observed in daily comparisons. Rebuilt every day from the official GOV.UK register. Covers the last 7 days.</description>
+    <language>en-GB</language>
+    <lastBuildDate>Sat, 12 Dec 2026 04:32:39 +0000</lastBuildDate>
+    <item>
+      <title>Acoup Ltd: sponsor record no longer observed</title>
+      <link>https://knowyoursponsor.co.uk/edinburgh/</link>
+      <guid isPermaLink="false">kys-edinburgh-removed-acoup-ltd-edinburgh</guid>
+      <pubDate>Sat, 12 Dec 2026 04:32:39 +0000</pubDate>
+      <category>removed</category>
+      <description>This exact name-and-town record no longer appears. The same sponsor name may remain elsewhere; the register gives no reason. Location: Edinburgh. Industry: Recruitment &amp; Staffing.</description>
+    </item>
+    <item>
+      <title>Edinburgh Care Limited: sponsor record no longer observed</title>
+      <link>https://knowyoursponsor.co.uk/edinburgh/</link>
+      <guid isPermaLink="false">kys-edinburgh-removed-edinburgh-care-limited-edinburgh</guid>
+      <pubDate>Sat, 12 Dec 2026 04:32:39 +0000</pubDate>
+      <category>removed</category>
+      <description>This exact name-and-town record no longer appears. The same sponsor name may remain elsewhere; the register gives no reason. Location: Edinburgh. Industry: Healthcare &amp; Care.</description>
+    </item>
+    <item>
+      <title>HIMALAYAN G4 LIMITED t/a The Everest: sponsor record no longer observed</title>
+      <link>https://knowyoursponsor.co.uk/edinburgh/</link>
+      <guid isPermaLink="false">kys-edinburgh-removed-himalayan-g4-limited-t-a-the-everest-edinburgh</guid>
+      <pubDate>Sat, 12 Dec 2026 04:32:39 +0000</pubDate>
+      <category>removed</category>
+      <description>This exact name-and-town record no longer appears. The same sponsor name may remain elsewhere; the register gives no reason. Location: Edinburgh. Industry: Hospitality &amp; Food.</description>
+    </item>
+    <item>
+      <title>MR WANG EDINBURGH LTD T/A CASSEROLE WANG: sponsor record no longer observed</title>
+      <link>https://knowyoursponsor.co.uk/edinburgh/</link>
+      <guid isPermaLink="false">kys-edinburgh-removed-mr-wang-edinburgh-ltd-t-a-casserole-wang-edinburgh</guid>
+      <pubDate>Sat, 12 Dec 2026 04:32:39 +0000</pubDate>
+      <category>removed</category>
+      <description>This exact name-and-town record no longer appears. The same sponsor name may remain elsewhere; the register gives no reason. Location: Edinburgh. Industry: Hospitality &amp; Food.</description>
+    </item>
+    <item>
+      <title>Goodson Associates: sponsor record first observed</title>
+      <link>https://knowyoursponsor.co.uk/edinburgh/</link>
+      <guid isPermaLink="false">kys-edinburgh-added-goodson-associates-edinburgh</guid>
+      <pubDate>Sat, 12 Dec 2026 04:32:39 +0000</pubDate>
+      <category>added</category>
+      <description>This exact name-and-town record first appeared in our comparison. That does not establish the licence grant date. Location: Edinburgh, Choose State. Industry: Finance &amp; Professional. Visa routes: Skilled Worker.</description>
+    </item>
+    <item>
+      <title>Mys Property Management Limited: sponsor record first observed</title>
+      <link>https://knowyoursponsor.co.uk/edinburgh/</link>
+      <guid isPermaLink="false">kys-edinburgh-added-mys-property-management-limited-edinburgh</guid>
+      <pubDate>Sat, 12 Dec 2026 04:32:39 +0000</pubDate>
+      <category>added</category>
+      <description>This exact name-and-town record first appeared in our comparison. That does not establish the licence grant date. Location: Edinburgh, City Of Edinburgh. Industry: Property &amp; Real Estate. Visa routes: Skilled Worker.</description>
+    </item>
+    <item>
+      <title>Zumo Financial Services Limited: sponsor record first observed</title>
+      <link>https://knowyoursponsor.co.uk/edinburgh/</link>
+      <guid isPermaLink="false">kys-edinburgh-added-zumo-financial-services-limited-edinburgh</guid>
+      <pubDate>Sat, 12 Dec 2026 04:32:39 +0000</pubDate>
+      <category>added</category>
+      <description>This exact name-and-town record first appeared in our comparison. That does not establish the licence grant date. Location: Edinburgh. Industry: Finance &amp; Professional. Visa routes: Skilled Worker.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "runId": "KYS-20261202T001213Z",
+  "status": "verified",
+  "publishedAt": "2026-12-01 10:32 UTC",
+  "retrievedAt": "2026-12-02 00:12 UTC",
+  "effectiveAt": "",
+  "effectiveAtStatus": "not published separately by the source",
+  "source": {
+    "name": "Home Office Register of Licensed Sponsors (Workers)",
+    "url": "https://assets.publishing.service.gov.uk/media/6b0ea11c7d0626d474c31123/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-01.csv",
+    "mediaType": "text/csv",
+    "sha256": "f733d099cac0ab3d974f2fd02d543fe93ad3d872cab22213422bece67a8705d5",
+    "bytes": 10905574,
+    "licence": "Open Government Licence v3.0",
+    "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  "pipeline": {
+    "parserVersion": "sponsor-register-parser/1",
+    "normalizerVersion": "sponsor-register-normalizer/1",
+    "outputSchemaVersion": "sponsor-register-output/1"
+  },
+  "input": {
+    "header": [
+      "Organisation Name",
+      "Town/City",
+      "County",
+      "Type & Rating",
+      "Route"
+    ],
+    "sourceRows": 142555,
+    "validRows": 142555,
+    "blankNameRows": 0,
+    "malformedRows": 0,
+    "exactDuplicateRows": 387
+  },
+  "output": {
+    "sponsorRecords": 127288,
+    "distinctSponsorNames": 127014,
+    "files": {
+      "data/sponsors.json": "34ddb4284247c149cb484edb9e20a69890e1843c9f0e72b9d64386fe42a4eac7",
+      "data/changes.json": "985f2ecf7a1a01fe6168f5b460b17d0ad4e805154494338c84017c76d45c308c",
+      "data/meta.json": "5145e8719a59c152259fa715fd77583f9ac57927037ce382ebd4938309ca75d3"
+    }
+  },
+  "events": {
+    "recordFirstObserved": 68,
+    "recordNoLongerObserved": 63,
+    "ratingChanged": 1
+  },
+  "quality": {
+    "schemaValidated": true,
+    "rowCountValidated": true,
+    "guardOverridden": false
+  },
+  "previousManifestSha256": "9239ab1e21b9f5bcbba3ee9e29042e6b6128749f5a9d89439fac728cea9596d3",
+  "manifestSha256": "7e85823bd93bf4f29baac6d43af66ccdc0f9542040747204fd2395f540b36e18"
+}

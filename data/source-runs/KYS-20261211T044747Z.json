@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "runId": "KYS-20261211T044747Z",
+  "status": "verified",
+  "publishedAt": "2026-12-10 13:22 UTC",
+  "retrievedAt": "2026-12-11 04:47 UTC",
+  "effectiveAt": "",
+  "effectiveAtStatus": "not published separately by the source",
+  "source": {
+    "name": "Home Office Register of Licensed Sponsors (Workers)",
+    "url": "https://assets.publishing.service.gov.uk/media/6b1a9b1c03ce23c9c0f8b36d/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-10.csv",
+    "mediaType": "text/csv",
+    "sha256": "068ee3112a13dcf96ed23b542425b40a71a2f477acb7933038a90a9d077c0e0b",
+    "bytes": 10911680,
+    "licence": "Open Government Licence v3.0",
+    "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  "pipeline": {
+    "parserVersion": "sponsor-register-parser/1",
+    "normalizerVersion": "sponsor-register-normalizer/1",
+    "outputSchemaVersion": "sponsor-register-output/1"
+  },
+  "input": {
+    "header": [
+      "Organisation Name",
+      "Town/City",
+      "County",
+      "Type & Rating",
+      "Route"
+    ],
+    "sourceRows": 142643,
+    "validRows": 142643,
+    "blankNameRows": 0,
+    "malformedRows": 0,
+    "exactDuplicateRows": 387
+  },
+  "output": {
+    "sponsorRecords": 127375,
+    "distinctSponsorNames": 127103,
+    "files": {
+      "data/sponsors.json": "eae47d1f28f42fe9c504db52c8888445fde9f328ff23839e25673baec7bc1e3a",
+      "data/changes.json": "75310b2c7005687fa4bd677961c89f8940ab5a3603d7b086b50da86f7c9f81ea",
+      "data/meta.json": "cba77708ec006e06a2b68b27b092c7572522feb8e72e805070dbee54219cebc3"
+    }
+  },
+  "events": {
+    "recordFirstObserved": 73,
+    "recordNoLongerObserved": 93,
+    "ratingChanged": 3
+  },
+  "quality": {
+    "schemaValidated": true,
+    "rowCountValidated": true,
+    "guardOverridden": false
+  },
+  "previousManifestSha256": "2afe5a1c1fcc055ca7e9f91cc32ff8a5e16df7f5abc77962e5bc098c5d8b206a",
+  "manifestSha256": "ac9cc4384789d9c001c383e1feaaf59de1943639afe8a123ff6941bc760caa6d"
+}

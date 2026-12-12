@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "runId": "KYS-20261123T102100Z",
+  "status": "verified",
+  "publishedAt": "2026-11-23 09:09 UTC",
+  "retrievedAt": "2026-11-23 10:21 UTC",
+  "effectiveAt": "",
+  "effectiveAtStatus": "not published separately by the source",
+  "source": {
+    "name": "Home Office Register of Licensed Sponsors (Workers)",
+    "url": "https://assets.publishing.service.gov.uk/media/6b04016c7851d12bf3b24652/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-23.csv",
+    "mediaType": "text/csv",
+    "sha256": "7b858a2734ffa6ce5f57b4d42c7811691823ec0e4267d331af048531e6adb494",
+    "bytes": 10929254,
+    "licence": "Open Government Licence v3.0",
+    "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  "pipeline": {
+    "parserVersion": "sponsor-register-parser/1",
+    "normalizerVersion": "sponsor-register-normalizer/1",
+    "outputSchemaVersion": "sponsor-register-output/1"
+  },
+  "input": {
+    "header": [
+      "Organisation Name",
+      "Town/City",
+      "County",
+      "Type & Rating",
+      "Route"
+    ],
+    "sourceRows": 142874,
+    "validRows": 142874,
+    "blankNameRows": 0,
+    "malformedRows": 0,
+    "exactDuplicateRows": 397
+  },
+  "output": {
+    "sponsorRecords": 127585,
+    "distinctSponsorNames": 127313,
+    "files": {
+      "data/sponsors.json": "fcac26744e72278b16db7ed6a4376295b93e064250da2de56ff07f08bdfa5e0c",
+      "data/changes.json": "aa5598639274c9b376c92e9dcf12d9df8e484264a7ea659495b7f89932064dd4",
+      "data/meta.json": "89a6e20619a6facec8fe2d795745a1392b4c4a1079493c3e60aadaef228eb4f5"
+    }
+  },
+  "events": {
+    "recordFirstObserved": 659,
+    "recordNoLongerObserved": 764,
+    "ratingChanged": 15
+  },
+  "quality": {
+    "schemaValidated": true,
+    "rowCountValidated": true,
+    "guardOverridden": false
+  },
+  "previousManifestSha256": "7fb192d48c05ec35a86587e919dbf3e892d4503649275c4d605b281d3e6a99dd",
+  "manifestSha256": "3216922236c8e2fad29ee18f202c2e3ea4a27e267169d9bf9e0e2a5a045411b9"
+}

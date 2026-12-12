@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>KnowYourSponsor: Visa sponsors added and removed in Glasgow</title>
+    <link>https://knowyoursponsor.co.uk/glasgow/</link>
+    <atom:link href="https://knowyoursponsor.co.uk/feeds/glasgow.xml" rel="self" type="application/rss+xml"/>
+    <description>Sponsor records in Glasgow first or no longer observed in daily comparisons. Rebuilt every day from the official GOV.UK register. Covers the last 7 days.</description>
+    <language>en-GB</language>
+    <lastBuildDate>Sat, 12 Dec 2026 04:32:39 +0000</lastBuildDate>
+    <item>
+      <title>BOMBAYWALLA LTD T/A BOMBAYWALLA INDIAN STREET KITCHEN: sponsor record no longer observed</title>
+      <link>https://knowyoursponsor.co.uk/glasgow/</link>
+      <guid isPermaLink="false">kys-glasgow-removed-bombaywalla-ltd-t-a-bombaywalla-indian-street-kitchen-glasgow</guid>
+      <pubDate>Sat, 12 Dec 2026 04:32:39 +0000</pubDate>
+      <category>removed</category>
+      <description>This exact name-and-town record no longer appears. The same sponsor name may remain elsewhere; the register gives no reason. Location: Glasgow. Industry: Hospitality &amp; Food.</description>
+    </item>
+    <item>
+      <title>Balloch Premier Limited: sponsor record first observed</title>
+      <link>https://knowyoursponsor.co.uk/glasgow/</link>
+      <guid isPermaLink="false">kys-glasgow-added-balloch-premier-limited-glasgow</guid>
+      <pubDate>Sat, 12 Dec 2026 04:32:39 +0000</pubDate>
+      <category>added</category>
+      <description>This exact name-and-town record first appeared in our comparison. That does not establish the licence grant date. Location: Glasgow. Industry: Other. Visa routes: Skilled Worker.</description>
+    </item>
+    <item>
+      <title>M S Solicitors and Notaries Public: sponsor record first observed</title>
+      <link>https://knowyoursponsor.co.uk/glasgow/</link>
+      <guid isPermaLink="false">kys-glasgow-added-m-s-solicitors-and-notaries-public-glasgow</guid>
+      <pubDate>Sat, 12 Dec 2026 04:32:39 +0000</pubDate>
+      <category>added</category>
+      <description>This exact name-and-town record first appeared in our comparison. That does not establish the licence grant date. Location: Glasgow. Industry: Finance &amp; Professional. Visa routes: Skilled Worker.</description>
+    </item>
+    <item>
+      <title>Milngavie Diners Ltd: sponsor record first observed</title>
+      <link>https://knowyoursponsor.co.uk/glasgow/</link>
+      <guid isPermaLink="false">kys-glasgow-added-milngavie-diners-ltd-glasgow</guid>
+      <pubDate>Sat, 12 Dec 2026 04:32:39 +0000</pubDate>
+      <category>added</category>
+      <description>This exact name-and-town record first appeared in our comparison. That does not establish the licence grant date. Location: Glasgow. Industry: Other. Visa routes: Skilled Worker.</description>
+    </item>
+    <item>
+      <title>Northern Star Trading Ltd: sponsor record first observed</title>
+      <link>https://knowyoursponsor.co.uk/glasgow/</link>
+      <guid isPermaLink="false">kys-glasgow-added-northern-star-trading-ltd-glasgow</guid>
+      <pubDate>Sat, 12 Dec 2026 04:32:39 +0000</pubDate>
+      <category>added</category>
+      <description>This exact name-and-town record first appeared in our comparison. That does not establish the licence grant date. Location: Glasgow. Industry: Retail &amp; Commerce. Visa routes: Skilled Worker.</description>
+    </item>
+    <item>
+      <title>Simba Management Ltd: sponsor record first observed</title>
+      <link>https://knowyoursponsor.co.uk/glasgow/</link>
+      <guid isPermaLink="false">kys-glasgow-added-simba-management-ltd-glasgow</guid>
+      <pubDate>Sat, 12 Dec 2026 04:32:39 +0000</pubDate>
+      <category>added</category>
+      <description>This exact name-and-town record first appeared in our comparison. That does not establish the licence grant date. Location: Glasgow. Industry: Other. Visa routes: Skilled Worker.</description>
+    </item>
+    <item>
+      <title>Tutman Fund Solutions Limited: sponsor record first observed</title>
+      <link>https://knowyoursponsor.co.uk/glasgow/</link>
+      <guid isPermaLink="false">kys-glasgow-added-tutman-fund-solutions-limited-glasgow</guid>
+      <pubDate>Sat, 12 Dec 2026 04:32:39 +0000</pubDate>
+      <category>added</category>
+      <description>This exact name-and-town record first appeared in our comparison. That does not establish the licence grant date. Location: Glasgow. Industry: Other. Visa routes: Skilled Worker.</description>
+    </item>
+  </channel>
+</rss>

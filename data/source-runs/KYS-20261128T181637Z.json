@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "runId": "KYS-20261128T181637Z",
+  "status": "verified",
+  "publishedAt": "2026-11-27 10:34 UTC",
+  "retrievedAt": "2026-11-28 18:16 UTC",
+  "effectiveAt": "",
+  "effectiveAtStatus": "not published separately by the source",
+  "source": {
+    "name": "Home Office Register of Licensed Sponsors (Workers)",
+    "url": "https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv",
+    "mediaType": "text/csv",
+    "sha256": "ceca856f09252847eb4aa36e194f25579e5c99fc73bf81e18baf7bd42149c077",
+    "bytes": 10908924,
+    "licence": "Open Government Licence v3.0",
+    "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  "pipeline": {
+    "parserVersion": "sponsor-register-parser/1",
+    "normalizerVersion": "sponsor-register-normalizer/1",
+    "outputSchemaVersion": "sponsor-register-output/1"
+  },
+  "input": {
+    "header": [
+      "Organisation Name",
+      "Town/City",
+      "County",
+      "Type & Rating",
+      "Route"
+    ],
+    "sourceRows": 142604,
+    "validRows": 142604,
+    "blankNameRows": 0,
+    "malformedRows": 0,
+    "exactDuplicateRows": 392
+  },
+  "output": {
+    "sponsorRecords": 127338,
+    "distinctSponsorNames": 127066,
+    "files": {
+      "data/sponsors.json": "07ff1c2c160a72c5c87826e4d00a404153a2f3e08f7fa0db35788dc1a15820d0",
+      "data/changes.json": "140f795b27b9cd4809291f8821cf6b9e5c7dd3263233a0c526d5e4b10d18ab10",
+      "data/meta.json": "aac7382dbf4d61ba731f4dce14647913ed5364364b547488daf7c44db101a2d0"
+    }
+  },
+  "events": {
+    "recordFirstObserved": 279,
+    "recordNoLongerObserved": 526,
+    "ratingChanged": 7
+  },
+  "quality": {
+    "schemaValidated": true,
+    "rowCountValidated": true,
+    "guardOverridden": false
+  },
+  "previousManifestSha256": "36a593045385e2e62208f3404031e60ba2825c9cd2d13ac0fe230a6d5c05c46e",
+  "manifestSha256": "2f6812262d030b0b019f25e7cf12a13de7a13687b047e628a9f94f2b8bda1599"
+}
