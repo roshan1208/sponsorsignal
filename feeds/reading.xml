@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>KnowYourSponsor: Visa sponsors added and removed in Reading</title>
+    <link>https://knowyoursponsor.co.uk/reading/</link>
+    <atom:link href="https://knowyoursponsor.co.uk/feeds/reading.xml" rel="self" type="application/rss+xml"/>
+    <description>Sponsor records in Reading first or no longer observed in daily comparisons. Rebuilt every day from the official GOV.UK register. Covers the last 7 days.</description>
+    <language>en-GB</language>
+    <lastBuildDate>Sat, 19 Dec 2026 06:16:42 +0000</lastBuildDate>
+    <item>
+      <title>Jmazra Ltd T/A Johnnos Pizza: sponsor record no longer observed</title>
+      <link>https://knowyoursponsor.co.uk/reading/</link>
+      <guid isPermaLink="false">kys-reading-removed-jmazra-ltd-t-a-johnnos-pizza-reading</guid>
+      <pubDate>Sat, 19 Dec 2026 06:16:42 +0000</pubDate>
+      <category>removed</category>
+      <description>This exact name-and-town record no longer appears. The same sponsor name may remain elsewhere; the register gives no reason. Location: Reading. Industry: Hospitality &amp; Food.</description>
+    </item>
+    <item>
+      <title>SIMPPLR Limited: sponsor record no longer observed</title>
+      <link>https://knowyoursponsor.co.uk/reading/</link>
+      <guid isPermaLink="false">kys-reading-removed-simpplr-limited-reading</guid>
+      <pubDate>Sat, 19 Dec 2026 06:16:42 +0000</pubDate>
+      <category>removed</category>
+      <description>This exact name-and-town record no longer appears. The same sponsor name may remain elsewhere; the register gives no reason. Location: Reading, Berkshire. Industry: Tech &amp; Software.</description>
+    </item>
+    <item>
+      <title>SSRM TECHNOLOGIES LTD: sponsor record no longer observed</title>
+      <link>https://knowyoursponsor.co.uk/reading/</link>
+      <guid isPermaLink="false">kys-reading-removed-ssrm-technologies-ltd-reading</guid>
+      <pubDate>Sat, 19 Dec 2026 06:16:42 +0000</pubDate>
+      <category>removed</category>
+      <description>This exact name-and-town record no longer appears. The same sponsor name may remain elsewhere; the register gives no reason. Location: Reading. Industry: Tech &amp; Software.</description>
+    </item>
+    <item>
+      <title>Sykes Capital Ltd: sponsor record no longer observed</title>
+      <link>https://knowyoursponsor.co.uk/reading/</link>
+      <guid isPermaLink="false">kys-reading-removed-sykes-capital-ltd-reading</guid>
+      <pubDate>Sat, 19 Dec 2026 06:16:42 +0000</pubDate>
+      <category>removed</category>
+      <description>This exact name-and-town record no longer appears. The same sponsor name may remain elsewhere; the register gives no reason. Location: Reading, Berkshire. Industry: Property &amp; Real Estate.</description>
+    </item>
+    <item>
+      <title>BERKSHIRE VAN HIRE LIMITED: sponsor record first observed</title>
+      <link>https://knowyoursponsor.co.uk/reading/</link>
+      <guid isPermaLink="false">kys-reading-added-berkshire-van-hire-limited-reading</guid>
+      <pubDate>Sat, 19 Dec 2026 06:16:42 +0000</pubDate>
+      <category>added</category>
+      <description>This exact name-and-town record first appeared in our comparison. That does not establish the licence grant date. Location: Reading. Industry: Other. Visa routes: Skilled Worker.</description>
+    </item>
+    <item>
+      <title>KHINDA BUILDING WORKS LIMITED: sponsor record first observed</title>
+      <link>https://knowyoursponsor.co.uk/reading/</link>
+      <guid isPermaLink="false">kys-reading-added-khinda-building-works-limited-reading</guid>
+      <pubDate>Sat, 19 Dec 2026 06:16:42 +0000</pubDate>
+      <category>added</category>
+      <description>This exact name-and-town record first appeared in our comparison. That does not establish the licence grant date. Location: Reading. Industry: Construction &amp; Engineering. Visa routes: Skilled Worker.</description>
+    </item>
+    <item>
+      <title>LIFT ME OFF LTD: sponsor record first observed</title>
+      <link>https://knowyoursponsor.co.uk/reading/</link>
+      <guid isPermaLink="false">kys-reading-added-lift-me-off-ltd-reading</guid>
+      <pubDate>Sat, 19 Dec 2026 06:16:42 +0000</pubDate>
+      <category>added</category>
+      <description>This exact name-and-town record first appeared in our comparison. That does not establish the licence grant date. Location: Reading, Berkshire. Industry: Other. Visa routes: Skilled Worker.</description>
+    </item>
+    <item>
+      <title>TEA PEOPLE LTD: sponsor record first observed</title>
+      <link>https://knowyoursponsor.co.uk/reading/</link>
+      <guid isPermaLink="false">kys-reading-added-tea-people-ltd-reading</guid>
+      <pubDate>Sat, 19 Dec 2026 06:16:42 +0000</pubDate>
+      <category>added</category>
+      <description>This exact name-and-town record first appeared in our comparison. That does not establish the licence grant date. Location: Reading. Industry: Other. Visa routes: Skilled Worker.</description>
+    </item>
+    <item>
+      <title>Versuni UK Limited: sponsor record first observed</title>
+      <link>https://knowyoursponsor.co.uk/reading/</link>
+      <guid isPermaLink="false">kys-reading-added-versuni-uk-limited-reading</guid>
+      <pubDate>Sat, 19 Dec 2026 06:16:42 +0000</pubDate>
+      <category>added</category>
+      <description>This exact name-and-town record first appeared in our comparison. That does not establish the licence grant date. Location: Reading. Industry: Manufacturing &amp; Industry. Visa routes: Global Business Mobility: Senior or Specialist Worker, Skilled Worker.</description>
+    </item>
+  </channel>
+</rss>

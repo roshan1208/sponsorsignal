@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>KnowYourSponsor: Visa sponsors added and removed in Leeds</title>
+    <link>https://knowyoursponsor.co.uk/leeds/</link>
+    <atom:link href="https://knowyoursponsor.co.uk/feeds/leeds.xml" rel="self" type="application/rss+xml"/>
+    <description>Sponsor records in Leeds first or no longer observed in daily comparisons. Rebuilt every day from the official GOV.UK register. Covers the last 7 days.</description>
+    <language>en-GB</language>
+    <lastBuildDate>Sat, 19 Dec 2026 06:16:42 +0000</lastBuildDate>
+    <item>
+      <title>Definition Group Holdings Ltd: sponsor record no longer observed</title>
+      <link>https://knowyoursponsor.co.uk/leeds/</link>
+      <guid isPermaLink="false">kys-leeds-removed-definition-group-holdings-ltd-leeds</guid>
+      <pubDate>Sat, 19 Dec 2026 06:16:42 +0000</pubDate>
+      <category>removed</category>
+      <description>This exact name-and-town record no longer appears. The same sponsor name may remain elsewhere; the register gives no reason. Location: Leeds. Industry: Other.</description>
+    </item>
+    <item>
+      <title>Hour of Grace Family Chapel International: sponsor record no longer observed</title>
+      <link>https://knowyoursponsor.co.uk/leeds/</link>
+      <guid isPermaLink="false">kys-leeds-removed-hour-of-grace-family-chapel-international-leeds</guid>
+      <pubDate>Sat, 19 Dec 2026 06:16:42 +0000</pubDate>
+      <category>removed</category>
+      <description>This exact name-and-town record no longer appears. The same sponsor name may remain elsewhere; the register gives no reason. Location: Leeds. Industry: Other.</description>
+    </item>
+    <item>
+      <title>kitchen in a box limited: sponsor record no longer observed</title>
+      <link>https://knowyoursponsor.co.uk/leeds/</link>
+      <guid isPermaLink="false">kys-leeds-removed-kitchen-in-a-box-limited-leeds</guid>
+      <pubDate>Sat, 19 Dec 2026 06:16:42 +0000</pubDate>
+      <category>removed</category>
+      <description>This exact name-and-town record no longer appears. The same sponsor name may remain elsewhere; the register gives no reason. Location: Leeds. Industry: Hospitality &amp; Food.</description>
+    </item>
+    <item>
+      <title>Konero Group Limited: sponsor record no longer observed</title>
+      <link>https://knowyoursponsor.co.uk/leeds/</link>
+      <guid isPermaLink="false">kys-leeds-removed-konero-group-limited-leeds</guid>
+      <pubDate>Sat, 19 Dec 2026 06:16:42 +0000</pubDate>
+      <category>removed</category>
+      <description>This exact name-and-town record no longer appears. The same sponsor name may remain elsewhere; the register gives no reason. Location: Leeds. Industry: Other.</description>
+    </item>
+    <item>
+      <title>Mohammed Sheraz T/A Whingate Fisheries: sponsor record no longer observed</title>
+      <link>https://knowyoursponsor.co.uk/leeds/</link>
+      <guid isPermaLink="false">kys-leeds-removed-mohammed-sheraz-t-a-whingate-fisheries-leeds</guid>
+      <pubDate>Sat, 19 Dec 2026 06:16:42 +0000</pubDate>
+      <category>removed</category>
+      <description>This exact name-and-town record no longer appears. The same sponsor name may remain elsewhere; the register gives no reason. Location: Leeds. Industry: Agriculture &amp; Food Production.</description>
+    </item>
+    <item>
+      <title>PHYSIO ASSIST LTD: sponsor record no longer observed</title>
+      <link>https://knowyoursponsor.co.uk/leeds/</link>
+      <guid isPermaLink="false">kys-leeds-removed-physio-assist-ltd-leeds</guid>
+      <pubDate>Sat, 19 Dec 2026 06:16:42 +0000</pubDate>
+      <category>removed</category>
+      <description>This exact name-and-town record no longer appears. The same sponsor name may remain elsewhere; the register gives no reason. Location: Leeds. Industry: Healthcare &amp; Care.</description>
+    </item>
+    <item>
+      <title>Definition Group Limited: sponsor record first observed</title>
+      <link>https://knowyoursponsor.co.uk/leeds/</link>
+      <guid isPermaLink="false">kys-leeds-added-definition-group-limited-leeds</guid>
+      <pubDate>Sat, 19 Dec 2026 06:16:42 +0000</pubDate>
+      <category>added</category>
+      <description>This exact name-and-town record first appeared in our comparison. That does not establish the licence grant date. Location: Leeds. Industry: Other. Visa routes: Skilled Worker.</description>
+    </item>
+    <item>
+      <title>ECA EDUCATION CONSULTANCY LIMITED: sponsor record first observed</title>
+      <link>https://knowyoursponsor.co.uk/leeds/</link>
+      <guid isPermaLink="false">kys-leeds-added-eca-education-consultancy-limited-leeds</guid>
+      <pubDate>Sat, 19 Dec 2026 06:16:42 +0000</pubDate>
+      <category>added</category>
+      <description>This exact name-and-town record first appeared in our comparison. That does not establish the licence grant date. Location: Leeds. Industry: Education &amp; Research. Visa routes: Skilled Worker.</description>
+    </item>
+    <item>
+      <title>JH Restaurants Ltd: sponsor record first observed</title>
+      <link>https://knowyoursponsor.co.uk/leeds/</link>
+      <guid isPermaLink="false">kys-leeds-added-jh-restaurants-ltd-leeds</guid>
+      <pubDate>Sat, 19 Dec 2026 06:16:42 +0000</pubDate>
+      <category>added</category>
+      <description>This exact name-and-town record first appeared in our comparison. That does not establish the licence grant date. Location: Leeds. Industry: Hospitality &amp; Food. Visa routes: Skilled Worker.</description>
+    </item>
+  </channel>
+</rss>

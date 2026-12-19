@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "runId": "KYS-20261215T061639Z",
+  "status": "verified",
+  "publishedAt": "2026-12-14 09:21 UTC",
+  "retrievedAt": "2026-12-15 06:16 UTC",
+  "effectiveAt": "",
+  "effectiveAtStatus": "not published separately by the source",
+  "source": {
+    "name": "Home Office Register of Licensed Sponsors (Workers)",
+    "url": "https://assets.publishing.service.gov.uk/media/6b1fb326aa474bcabefc4711/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-14.csv",
+    "mediaType": "text/csv",
+    "sha256": "5c986c719b028e90dcd5728f5bcee2a59ce98611fc8ab6b450251de2584bd998",
+    "bytes": 10904252,
+    "licence": "Open Government Licence v3.0",
+    "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  "pipeline": {
+    "parserVersion": "sponsor-register-parser/1",
+    "normalizerVersion": "sponsor-register-normalizer/1",
+    "outputSchemaVersion": "sponsor-register-output/1"
+  },
+  "input": {
+    "header": [
+      "Organisation Name",
+      "Town/City",
+      "County",
+      "Type & Rating",
+      "Route"
+    ],
+    "sourceRows": 142548,
+    "validRows": 142548,
+    "blankNameRows": 0,
+    "malformedRows": 0,
+    "exactDuplicateRows": 385
+  },
+  "output": {
+    "sponsorRecords": 127291,
+    "distinctSponsorNames": 127020,
+    "files": {
+      "data/sponsors.json": "d97dc1f8611867d53960a636aca3ab19fe87e50cd12f7eed630f4d1c24618f58",
+      "data/changes.json": "bbac634fad4df7a02fa60ce6f59c1374d7b04c5a179682f24896cf6948c4f593",
+      "data/meta.json": "7661605539469cf604bf0c267db158c2b6a54105301648e7752cefc804fe68f2"
+    }
+  },
+  "events": {
+    "recordFirstObserved": 128,
+    "recordNoLongerObserved": 199,
+    "ratingChanged": 3
+  },
+  "quality": {
+    "schemaValidated": true,
+    "rowCountValidated": true,
+    "guardOverridden": false
+  },
+  "previousManifestSha256": "d7e3eb41534e60357d89d8251c18287cb633fbde2d151dd94a56befec34e5fc6",
+  "manifestSha256": "5c2d75239b3af4dcb34a0cd92b439f4dae5646195e0b1622f3f663af2c118db0"
+}
