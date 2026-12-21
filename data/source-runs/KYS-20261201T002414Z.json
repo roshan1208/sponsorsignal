@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "runId": "KYS-20261201T002414Z",
+  "status": "verified",
+  "publishedAt": "2026-11-30 09:22 UTC",
+  "retrievedAt": "2026-12-01 00:24 UTC",
+  "effectiveAt": "",
+  "effectiveAtStatus": "not published separately by the source",
+  "source": {
+    "name": "Home Office Register of Licensed Sponsors (Workers)",
+    "url": "https://assets.publishing.service.gov.uk/media/6b0d3baec29db7468056c1fa/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-30.csv",
+    "mediaType": "text/csv",
+    "sha256": "afac9d662dbcdf65bcc24a5727e8b97da6eee5269f59114724593801b0ac42ac",
+    "bytes": 10904820,
+    "licence": "Open Government Licence v3.0",
+    "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  "pipeline": {
+    "parserVersion": "sponsor-register-parser/1",
+    "normalizerVersion": "sponsor-register-normalizer/1",
+    "outputSchemaVersion": "sponsor-register-output/1"
+  },
+  "input": {
+    "header": [
+      "Organisation Name",
+      "Town/City",
+      "County",
+      "Type & Rating",
+      "Route"
+    ],
+    "sourceRows": 142548,
+    "validRows": 142548,
+    "blankNameRows": 0,
+    "malformedRows": 0,
+    "exactDuplicateRows": 389
+  },
+  "output": {
+    "sponsorRecords": 127283,
+    "distinctSponsorNames": 127010,
+    "files": {
+      "data/sponsors.json": "ffa2cd12ee8cb169d4094ad3f1bbd5421b2d8f560fab6bb50631667fdb8339fb",
+      "data/changes.json": "ee88b79a5c24487b3b55acd2ebaa561b5efc5569e431a3212dc757c3e614d47e",
+      "data/meta.json": "4455b1d645526ca5a7e5b1e24bceb94d7b6917059a54ee56f24e25f053d26ce9"
+    }
+  },
+  "events": {
+    "recordFirstObserved": 96,
+    "recordNoLongerObserved": 151,
+    "ratingChanged": 1
+  },
+  "quality": {
+    "schemaValidated": true,
+    "rowCountValidated": true,
+    "guardOverridden": false
+  },
+  "previousManifestSha256": "f902ec9ff70b62684a830731f514d7ad7526fa922f0ebf4f1fc09a6118955514",
+  "manifestSha256": "9239ab1e21b9f5bcbba3ee9e29042e6b6128749f5a9d89439fac728cea9596d3"
+}

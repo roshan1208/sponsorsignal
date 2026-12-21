@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>KnowYourSponsor: Visa sponsors added and removed in Nottingham</title>
+    <link>https://knowyoursponsor.co.uk/nottingham/</link>
+    <atom:link href="https://knowyoursponsor.co.uk/feeds/nottingham.xml" rel="self" type="application/rss+xml"/>
+    <description>Sponsor records in Nottingham first or no longer observed in daily comparisons. Rebuilt every day from the official GOV.UK register. Covers the last 7 days.</description>
+    <language>en-GB</language>
+    <lastBuildDate>Mon, 21 Dec 2026 06:16:33 +0000</lastBuildDate>
+    <item>
+      <title>Distinction Limited: sponsor record no longer observed</title>
+      <link>https://knowyoursponsor.co.uk/nottingham/</link>
+      <guid isPermaLink="false">kys-nottingham-removed-distinction-limited-nottingham</guid>
+      <pubDate>Mon, 21 Dec 2026 06:16:33 +0000</pubDate>
+      <category>removed</category>
+      <description>This exact name-and-town record no longer appears. The same sponsor name may remain elsewhere; the register gives no reason. Location: Nottingham. Industry: Tech &amp; Software.</description>
+    </item>
+    <item>
+      <title>FIRST CHOICE BUILDING SERVICES NOTTINGHAM LTD: sponsor record no longer observed</title>
+      <link>https://knowyoursponsor.co.uk/nottingham/</link>
+      <guid isPermaLink="false">kys-nottingham-removed-first-choice-building-services-nottingham-ltd-nottingham</guid>
+      <pubDate>Mon, 21 Dec 2026 06:16:33 +0000</pubDate>
+      <category>removed</category>
+      <description>This exact name-and-town record no longer appears. The same sponsor name may remain elsewhere; the register gives no reason. Location: Nottingham. Industry: Construction &amp; Engineering.</description>
+    </item>
+    <item>
+      <title>FIRSTCALL 247 LIMITED: sponsor record no longer observed</title>
+      <link>https://knowyoursponsor.co.uk/nottingham/</link>
+      <guid isPermaLink="false">kys-nottingham-removed-firstcall-247-limited-nottingham</guid>
+      <pubDate>Mon, 21 Dec 2026 06:16:33 +0000</pubDate>
+      <category>removed</category>
+      <description>This exact name-and-town record no longer appears. The same sponsor name may remain elsewhere; the register gives no reason. Location: Nottingham. Industry: Recruitment &amp; Staffing.</description>
+    </item>
+    <item>
+      <title>Goshen Pharmacy Limited: sponsor record no longer observed</title>
+      <link>https://knowyoursponsor.co.uk/nottingham/</link>
+      <guid isPermaLink="false">kys-nottingham-removed-goshen-pharmacy-limited-nottingham</guid>
+      <pubDate>Mon, 21 Dec 2026 06:16:33 +0000</pubDate>
+      <category>removed</category>
+      <description>This exact name-and-town record no longer appears. The same sponsor name may remain elsewhere; the register gives no reason. Location: Nottingham, Nottinghamshire. Industry: Retail &amp; Commerce.</description>
+    </item>
+    <item>
+      <title>Axiell ALM Limited: sponsor record first observed</title>
+      <link>https://knowyoursponsor.co.uk/nottingham/</link>
+      <guid isPermaLink="false">kys-nottingham-added-axiell-alm-limited-nottingham</guid>
+      <pubDate>Mon, 21 Dec 2026 06:16:33 +0000</pubDate>
+      <category>added</category>
+      <description>This exact name-and-town record first appeared in our comparison. That does not establish the licence grant date. Location: Nottingham. Industry: Other. Visa routes: Skilled Worker.</description>
+    </item>
+    <item>
+      <title>HADY BUILDERS LTD: sponsor record first observed</title>
+      <link>https://knowyoursponsor.co.uk/nottingham/</link>
+      <guid isPermaLink="false">kys-nottingham-added-hady-builders-ltd-nottingham</guid>
+      <pubDate>Mon, 21 Dec 2026 06:16:33 +0000</pubDate>
+      <category>added</category>
+      <description>This exact name-and-town record first appeared in our comparison. That does not establish the licence grant date. Location: Nottingham. Industry: Construction &amp; Engineering. Visa routes: Skilled Worker.</description>
+    </item>
+    <item>
+      <title>HW Consulting Engineers Limited: sponsor record first observed</title>
+      <link>https://knowyoursponsor.co.uk/nottingham/</link>
+      <guid isPermaLink="false">kys-nottingham-added-hw-consulting-engineers-limited-nottingham</guid>
+      <pubDate>Mon, 21 Dec 2026 06:16:33 +0000</pubDate>
+      <category>added</category>
+      <description>This exact name-and-town record first appeared in our comparison. That does not establish the licence grant date. Location: Nottingham, Nottinghamshire. Industry: Construction &amp; Engineering. Visa routes: Skilled Worker.</description>
+    </item>
+    <item>
+      <title>Peeko Limited: sponsor record first observed</title>
+      <link>https://knowyoursponsor.co.uk/nottingham/</link>
+      <guid isPermaLink="false">kys-nottingham-added-peeko-limited-nottingham</guid>
+      <pubDate>Mon, 21 Dec 2026 06:16:33 +0000</pubDate>
+      <category>added</category>
+      <description>This exact name-and-town record first appeared in our comparison. That does not establish the licence grant date. Location: Nottingham. Industry: Other. Visa routes: Skilled Worker.</description>
+    </item>
+  </channel>
+</rss>

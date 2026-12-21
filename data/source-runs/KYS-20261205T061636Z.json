@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "runId": "KYS-20261205T061636Z",
+  "status": "verified",
+  "publishedAt": "2026-12-04 09:24 UTC",
+  "retrievedAt": "2026-12-05 06:16 UTC",
+  "effectiveAt": "",
+  "effectiveAtStatus": "not published separately by the source",
+  "source": {
+    "name": "Home Office Register of Licensed Sponsors (Workers)",
+    "url": "https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv",
+    "mediaType": "text/csv",
+    "sha256": "3e0498366bc27aa3529a9b36e745cf97210386e83e9602b172a38e3e8177eedb",
+    "bytes": 10908810,
+    "licence": "Open Government Licence v3.0",
+    "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  "pipeline": {
+    "parserVersion": "sponsor-register-parser/1",
+    "normalizerVersion": "sponsor-register-normalizer/1",
+    "outputSchemaVersion": "sponsor-register-output/1"
+  },
+  "input": {
+    "header": [
+      "Organisation Name",
+      "Town/City",
+      "County",
+      "Type & Rating",
+      "Route"
+    ],
+    "sourceRows": 142600,
+    "validRows": 142600,
+    "blankNameRows": 0,
+    "malformedRows": 0,
+    "exactDuplicateRows": 386
+  },
+  "output": {
+    "sponsorRecords": 127326,
+    "distinctSponsorNames": 127054,
+    "files": {
+      "data/sponsors.json": "7ac55d090960f2fd36d1edc5f9bf1eefc90bc82cc75f056abd102995e7f97fe2",
+      "data/changes.json": "1c2a3ce472939be421b426ba729b63c0bc828ec7d969ae4ae4ec1d865ac53428",
+      "data/meta.json": "0157a029a56d563c49438023c12fa8b63373536af7de81d715b0f27a9dd82a32"
+    }
+  },
+  "events": {
+    "recordFirstObserved": 62,
+    "recordNoLongerObserved": 53,
+    "ratingChanged": 1
+  },
+  "quality": {
+    "schemaValidated": true,
+    "rowCountValidated": true,
+    "guardOverridden": false
+  },
+  "previousManifestSha256": "eb75669e752755bd4db8b1cac2b08f426ee7656fe81c49a094fd3764d77e371e",
+  "manifestSha256": "de6b57815197450eee034d8117e7705ded3793c2c13d17cf616a1650e521b1b1"
+}

@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "runId": "KYS-20261123T102955Z",
+  "status": "verified",
+  "publishedAt": "2026-11-23 09:09 UTC",
+  "retrievedAt": "2026-11-23 10:29 UTC",
+  "effectiveAt": "",
+  "effectiveAtStatus": "not published separately by the source",
+  "source": {
+    "name": "Home Office Register of Licensed Sponsors (Workers)",
+    "url": "https://assets.publishing.service.gov.uk/media/6b04016c7851d12bf3b24652/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-23.csv",
+    "mediaType": "text/csv",
+    "sha256": "7b858a2734ffa6ce5f57b4d42c7811691823ec0e4267d331af048531e6adb494",
+    "bytes": 10929254,
+    "licence": "Open Government Licence v3.0",
+    "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  "pipeline": {
+    "parserVersion": "sponsor-register-parser/1",
+    "normalizerVersion": "sponsor-register-normalizer/1",
+    "outputSchemaVersion": "sponsor-register-output/1"
+  },
+  "input": {
+    "header": [
+      "Organisation Name",
+      "Town/City",
+      "County",
+      "Type & Rating",
+      "Route"
+    ],
+    "sourceRows": 142874,
+    "validRows": 142874,
+    "blankNameRows": 0,
+    "malformedRows": 0,
+    "exactDuplicateRows": 397
+  },
+  "output": {
+    "sponsorRecords": 127585,
+    "distinctSponsorNames": 127313,
+    "files": {
+      "data/sponsors.json": "87ccd06eb95a4aba69465ff3d0566889ce1a9c143ae9c07e52c372fbf007fe12",
+      "data/changes.json": "a5aed5f3088f74928c18fdc6d8ebe749d858f1751d66be0bdb027fee457abce9",
+      "data/meta.json": "a8c5f0b4eb4d3759bac597fea47125c671fb36647001a5a594f4183bfaea0206"
+    }
+  },
+  "events": {
+    "recordFirstObserved": 0,
+    "recordNoLongerObserved": 0,
+    "ratingChanged": 0
+  },
+  "quality": {
+    "schemaValidated": true,
+    "rowCountValidated": true,
+    "guardOverridden": false
+  },
+  "previousManifestSha256": "3216922236c8e2fad29ee18f202c2e3ea4a27e267169d9bf9e0e2a5a045411b9",
+  "manifestSha256": "98e5f31d0aa9c2196e2b89a95ebd96237076077171c468613558b16990097c44"
+}

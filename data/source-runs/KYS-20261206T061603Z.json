@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "runId": "KYS-20261206T061603Z",
+  "status": "verified",
+  "publishedAt": "2026-12-04 09:24 UTC",
+  "retrievedAt": "2026-12-06 06:16 UTC",
+  "effectiveAt": "",
+  "effectiveAtStatus": "not published separately by the source",
+  "source": {
+    "name": "Home Office Register of Licensed Sponsors (Workers)",
+    "url": "https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv",
+    "mediaType": "text/csv",
+    "sha256": "3e0498366bc27aa3529a9b36e745cf97210386e83e9602b172a38e3e8177eedb",
+    "bytes": 10908810,
+    "licence": "Open Government Licence v3.0",
+    "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  "pipeline": {
+    "parserVersion": "sponsor-register-parser/1",
+    "normalizerVersion": "sponsor-register-normalizer/1",
+    "outputSchemaVersion": "sponsor-register-output/1"
+  },
+  "input": {
+    "header": [
+      "Organisation Name",
+      "Town/City",
+      "County",
+      "Type & Rating",
+      "Route"
+    ],
+    "sourceRows": 142600,
+    "validRows": 142600,
+    "blankNameRows": 0,
+    "malformedRows": 0,
+    "exactDuplicateRows": 386
+  },
+  "output": {
+    "sponsorRecords": 127326,
+    "distinctSponsorNames": 127054,
+    "files": {
+      "data/sponsors.json": "ade37d3128d3a2fa5ab23f9335fd75db18b66f2d00458f576cd03a4965f33c69",
+      "data/changes.json": "804a86f014a8565265c8fedde8d4d2b827fba1da3c74fa9436d7680ab5afc4fb",
+      "data/meta.json": "2855bad72bf49859ecba2df2e51ebeab87fc0cea9af5bc162fb4677823adff9d"
+    }
+  },
+  "events": {
+    "recordFirstObserved": 0,
+    "recordNoLongerObserved": 0,
+    "ratingChanged": 0
+  },
+  "quality": {
+    "schemaValidated": true,
+    "rowCountValidated": true,
+    "guardOverridden": false
+  },
+  "previousManifestSha256": "de6b57815197450eee034d8117e7705ded3793c2c13d17cf616a1650e521b1b1",
+  "manifestSha256": "cb46c45aeafc0f243443f6b2a0e151ccfb8fe3981762b3a5e858d8bdbb937afa"
+}

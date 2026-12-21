@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "runId": "KYS-20261220T061638Z",
+  "status": "verified",
+  "publishedAt": "2026-12-18 09:12 UTC",
+  "retrievedAt": "2026-12-20 06:16 UTC",
+  "effectiveAt": "",
+  "effectiveAtStatus": "not published separately by the source",
+  "source": {
+    "name": "Home Office Register of Licensed Sponsors (Workers)",
+    "url": "https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv",
+    "mediaType": "text/csv",
+    "sha256": "2a7ea305c6b166db1949f4304168d4620f32f38d0763943c5eec6b1fa85af571",
+    "bytes": 10904895,
+    "licence": "Open Government Licence v3.0",
+    "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  "pipeline": {
+    "parserVersion": "sponsor-register-parser/1",
+    "normalizerVersion": "sponsor-register-normalizer/1",
+    "outputSchemaVersion": "sponsor-register-output/1"
+  },
+  "input": {
+    "header": [
+      "Organisation Name",
+      "Town/City",
+      "County",
+      "Type & Rating",
+      "Route"
+    ],
+    "sourceRows": 142566,
+    "validRows": 142566,
+    "blankNameRows": 0,
+    "malformedRows": 0,
+    "exactDuplicateRows": 385
+  },
+  "output": {
+    "sponsorRecords": 127310,
+    "distinctSponsorNames": 127038,
+    "files": {
+      "data/sponsors.json": "129766b7a6f70c9d2d624486c48821f49be0c30d22750b54a2e7d8270ec26ce0",
+      "data/changes.json": "ba0cd82506cae998f86964a87b199eb2f2f6922d1fa8107560677391407929ea",
+      "data/meta.json": "58a3270b56d80545b14183726c0900fc7f00f32883c400b95d88f2851c798905"
+    }
+  },
+  "events": {
+    "recordFirstObserved": 0,
+    "recordNoLongerObserved": 0,
+    "ratingChanged": 0
+  },
+  "quality": {
+    "schemaValidated": true,
+    "rowCountValidated": true,
+    "guardOverridden": false
+  },
+  "previousManifestSha256": "fe5b0c43fbb99ffa3e410f9997efbe4bcd7aa3296a630672e5a2be85adc45f98",
+  "manifestSha256": "b3655f61ded9d07d27388841944e34781227670ed840a67d264fe368fdeb8bfa"
+}

@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "runId": "KYS-20261210T014659Z",
+  "status": "verified",
+  "publishedAt": "2026-12-09 09:59 UTC",
+  "retrievedAt": "2026-12-10 01:46 UTC",
+  "effectiveAt": "",
+  "effectiveAtStatus": "not published separately by the source",
+  "source": {
+    "name": "Home Office Register of Licensed Sponsors (Workers)",
+    "url": "https://assets.publishing.service.gov.uk/media/6b191bc3011dafcc5116683c/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-09.csv",
+    "mediaType": "text/csv",
+    "sha256": "64a4498a529941ac48c886887625ba018eb6b710c32ea0ef3c26eebb01ef4631",
+    "bytes": 10912350,
+    "licence": "Open Government Licence v3.0",
+    "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  "pipeline": {
+    "parserVersion": "sponsor-register-parser/1",
+    "normalizerVersion": "sponsor-register-normalizer/1",
+    "outputSchemaVersion": "sponsor-register-output/1"
+  },
+  "input": {
+    "header": [
+      "Organisation Name",
+      "Town/City",
+      "County",
+      "Type & Rating",
+      "Route"
+    ],
+    "sourceRows": 142654,
+    "validRows": 142654,
+    "blankNameRows": 0,
+    "malformedRows": 0,
+    "exactDuplicateRows": 387
+  },
+  "output": {
+    "sponsorRecords": 127395,
+    "distinctSponsorNames": 127122,
+    "files": {
+      "data/sponsors.json": "3313bcc2b05b2da7241a34b2f594eba9421572d1d2aaa65b321be1ce08603ab8",
+      "data/changes.json": "2dbcf8ade1fc2281536af0afdd0a34fc882fb6d2e469204b01c8cfb659b9720c",
+      "data/meta.json": "6283c0b24c771715287cf2863283f711f7f7a7d22b4fff0da01dab2def05f99c"
+    }
+  },
+  "events": {
+    "recordFirstObserved": 83,
+    "recordNoLongerObserved": 53,
+    "ratingChanged": 1
+  },
+  "quality": {
+    "schemaValidated": true,
+    "rowCountValidated": true,
+    "guardOverridden": false
+  },
+  "previousManifestSha256": "bcccb45bde4b44b46f9adc81fa19bb0fec5bcc185e07c3ca19e3b7fb6b34e408",
+  "manifestSha256": "edbb682529847e9057672e9c36cd9a81a9bf0084bd8fb2d18e67a71683dfc332"
+}
